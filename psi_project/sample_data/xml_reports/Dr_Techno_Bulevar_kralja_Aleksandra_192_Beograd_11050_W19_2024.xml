@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Dr Techno</store_name>
+  <store_address>Bulevar kralja Aleksandra 192, Beograd 11050</store_address>
+  <week_number>19</week_number>
+  <year>2024</year>
+  <report_date>2024-05-06</report_date>
+  <products>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>38</inventory_start>
+      <inventory_end>37</inventory_end>
+    </product>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>19</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>38</inventory_start>
+      <inventory_end>19</inventory_end>
+    </product>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>19</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>41</inventory_start>
+      <inventory_end>22</inventory_end>
+    </product>
+    <product ean="4711081498327" sku="ASUS-ROG-Z790-HERO">
+      <name>ASUS ROG Maximus Z790 Hero</name>
+      <category>Motherboards</category>
+      <brand>ASUS</brand>
+      <quantity_sold>23</quantity_sold>
+      <unit_price>629.99</unit_price>
+      <inventory_start>73</inventory_start>
+      <inventory_end>50</inventory_end>
+    </product>
+  </products>
+</psi_report>

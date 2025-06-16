@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Gigatron</store_name>
+  <store_address>Bulevar Nemanjića 11, Niš 18000</store_address>
+  <week_number>20</week_number>
+  <year>2024</year>
+  <report_date>2024-05-13</report_date>
+  <products>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>16</inventory_start>
+      <inventory_end>15</inventory_end>
+    </product>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>22</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>59</inventory_start>
+      <inventory_end>37</inventory_end>
+    </product>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>7</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>48</inventory_start>
+      <inventory_end>41</inventory_end>
+    </product>
+    <product ean="0196118999999" sku="DELL-XPS-15-9520">
+      <name>Dell XPS 15 (9520)</name>
+      <category>Laptops</category>
+      <brand>Dell</brand>
+      <quantity_sold>22</quantity_sold>
+      <unit_price>2349.00</unit_price>
+      <inventory_start>54</inventory_start>
+      <inventory_end>32</inventory_end>
+    </product>
+  </products>
+</psi_report>

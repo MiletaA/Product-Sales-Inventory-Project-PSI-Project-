@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Tech Haven</store_name>
+  <store_address>456 Tech Street, Techville 54321</store_address>
+  <company_name>Tech Solutions Inc.</company_name>
+  <week_number>26</week_number>
+  <year>2024</year>
+  <report_date>2024-06-24</report_date>
+  <products>
+    <product ean="1122334455667" sku="TH-LAP-001">
+      <name>SuperFast Laptop 15"</name>
+      <category>Laptops</category>
+      <brand>Innovate</brand>
+      <quantity_sold>5</quantity_sold>
+      <unit_price>1299.99</unit_price>
+      <inventory_start>15</inventory_start>
+      <inventory_end>10</inventory_end>
+    </product>
+    <product ean="2233445566778" sku="TH-MON-001">
+      <name>CrystalClear 27" 4K Monitor</name>
+      <category>Monitors</category>
+      <brand>ViewSonic</brand>
+      <quantity_sold>8</quantity_sold>
+      <unit_price>499.99</unit_price>
+      <inventory_start>20</inventory_start>
+      <inventory_end>12</inventory_end>
+    </product>
+  </products>
+</psi_report>

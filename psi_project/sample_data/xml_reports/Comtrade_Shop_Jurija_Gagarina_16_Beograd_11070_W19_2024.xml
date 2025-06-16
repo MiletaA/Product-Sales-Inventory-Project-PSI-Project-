@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Comtrade Shop</store_name>
+  <store_address>Jurija Gagarina 16, Beograd 11070</store_address>
+  <week_number>19</week_number>
+  <year>2024</year>
+  <report_date>2024-05-06</report_date>
+  <products>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>19</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>58</inventory_start>
+      <inventory_end>39</inventory_end>
+    </product>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>19</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>30</inventory_start>
+      <inventory_end>11</inventory_end>
+    </product>
+    <product ean="4711081498327" sku="ASUS-ROG-Z790-HERO">
+      <name>ASUS ROG Maximus Z790 Hero</name>
+      <category>Motherboards</category>
+      <brand>ASUS</brand>
+      <quantity_sold>6</quantity_sold>
+      <unit_price>629.99</unit_price>
+      <inventory_start>52</inventory_start>
+      <inventory_end>46</inventory_end>
+    </product>
+    <product ean="4719331830172" sku="GIGA-B650-AORUS-ELITE">
+      <name>Gigabyte B650 AORUS Elite AX</name>
+      <category>Motherboards</category>
+      <brand>Gigabyte</brand>
+      <quantity_sold>2</quantity_sold>
+      <unit_price>219.99</unit_price>
+      <inventory_start>33</inventory_start>
+      <inventory_end>31</inventory_end>
+    </product>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>16</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>64</inventory_start>
+      <inventory_end>48</inventory_end>
+    </product>
+  </products>
+</psi_report>

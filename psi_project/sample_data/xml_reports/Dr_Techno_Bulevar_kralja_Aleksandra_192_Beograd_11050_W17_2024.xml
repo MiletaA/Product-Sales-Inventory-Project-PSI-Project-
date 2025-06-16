@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Dr Techno</store_name>
+  <store_address>Bulevar kralja Aleksandra 192, Beograd 11050</store_address>
+  <week_number>17</week_number>
+  <year>2024</year>
+  <report_date>2024-04-22</report_date>
+  <products>
+    <product ean="4719331830172" sku="GIGA-B650-AORUS-ELITE">
+      <name>Gigabyte B650 AORUS Elite AX</name>
+      <category>Motherboards</category>
+      <brand>Gigabyte</brand>
+      <quantity_sold>23</quantity_sold>
+      <unit_price>219.99</unit_price>
+      <inventory_start>63</inventory_start>
+      <inventory_end>40</inventory_end>
+    </product>
+    <product ean="4711081498327" sku="ASUS-ROG-Z790-HERO">
+      <name>ASUS ROG Maximus Z790 Hero</name>
+      <category>Motherboards</category>
+      <brand>ASUS</brand>
+      <quantity_sold>18</quantity_sold>
+      <unit_price>629.99</unit_price>
+      <inventory_start>55</inventory_start>
+      <inventory_end>37</inventory_end>
+    </product>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>20</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>42</inventory_start>
+      <inventory_end>22</inventory_end>
+    </product>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>16</inventory_start>
+      <inventory_end>15</inventory_end>
+    </product>
+  </products>
+</psi_report>

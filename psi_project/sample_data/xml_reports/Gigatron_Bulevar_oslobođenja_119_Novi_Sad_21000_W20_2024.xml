@@ -1,0 +1,109 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Gigatron</store_name>
+  <store_address>Bulevar oslobođenja 119, Novi Sad 21000</store_address>
+  <week_number>20</week_number>
+  <year>2024</year>
+  <report_date>2024-05-13</report_date>
+  <products>
+    <product ean="0843368065307" sku="AMD-RX7900XTX-24GB">
+      <name>Sapphire Nitro+ AMD Radeon RX 7900 XTX 24GB</name>
+      <category>Graphics Cards</category>
+      <brand>Sapphire</brand>
+      <quantity_sold>20</quantity_sold>
+      <unit_price>1199.99</unit_price>
+      <inventory_start>45</inventory_start>
+      <inventory_end>25</inventory_end>
+    </product>
+    <product ean="0740617325606" sku="KING-DDR5-32GB-FURY">
+      <name>Kingston FURY Beast 32GB (2x16GB) DDR5 6000MHz</name>
+      <category>Memory</category>
+      <brand>Kingston</brand>
+      <quantity_sold>4</quantity_sold>
+      <unit_price>124.99</unit_price>
+      <inventory_start>12</inventory_start>
+      <inventory_end>8</inventory_end>
+    </product>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>4</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>31</inventory_start>
+      <inventory_end>27</inventory_end>
+    </product>
+    <product ean="4719072618536" sku="MSI-RTX4090-GAMINGX">
+      <name>MSI GeForce RTX 4090 Gaming X Trio 24G</name>
+      <category>Graphics Cards</category>
+      <brand>MSI</brand>
+      <quantity_sold>21</quantity_sold>
+      <unit_price>1999.99</unit_price>
+      <inventory_start>65</inventory_start>
+      <inventory_end>44</inventory_end>
+    </product>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>16</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>46</inventory_start>
+      <inventory_end>30</inventory_end>
+    </product>
+    <product ean="9876543210987" sku="LOGI-502">
+      <name>Logitech G502 Hero Mouse</name>
+      <category>Mice</category>
+      <brand>Logitech</brand>
+      <quantity_sold>3</quantity_sold>
+      <unit_price>80.00</unit_price>
+      <inventory_start>29</inventory_start>
+      <inventory_end>26</inventory_end>
+    </product>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>35</inventory_start>
+      <inventory_end>34</inventory_end>
+    </product>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>6</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>47</inventory_start>
+      <inventory_end>41</inventory_end>
+    </product>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>5</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>51</inventory_start>
+      <inventory_end>46</inventory_end>
+    </product>
+    <product ean="0617885022628" sku="STEEL-APEX-PRO">
+      <name>SteelSeries Apex Pro TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>SteelSeries</brand>
+      <quantity_sold>10</quantity_sold>
+      <unit_price>179.99</unit_price>
+      <inventory_start>47</inventory_start>
+      <inventory_end>37</inventory_end>
+    </product>
+    <product ean="811659039989" sku="RAZER-BLACKSHARK-V2">
+      <name>Razer BlackShark V2</name>
+      <category>Headsets</category>
+      <brand>Razer</brand>
+      <quantity_sold>25</quantity_sold>
+      <unit_price>99.99</unit_price>
+      <inventory_start>57</inventory_start>
+      <inventory_end>32</inventory_end>
+    </product>
+  </products>
+</psi_report>

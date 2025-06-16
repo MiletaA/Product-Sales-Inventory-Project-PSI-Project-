@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Comtrade Shop</store_name>
+  <store_address>Jurija Gagarina 16, Beograd 11070</store_address>
+  <week_number>21</week_number>
+  <year>2024</year>
+  <report_date>2024-05-20</report_date>
+  <products>
+    <product ean="4711081498327" sku="ASUS-ROG-Z790-HERO">
+      <name>ASUS ROG Maximus Z790 Hero</name>
+      <category>Motherboards</category>
+      <brand>ASUS</brand>
+      <quantity_sold>13</quantity_sold>
+      <unit_price>629.99</unit_price>
+      <inventory_start>25</inventory_start>
+      <inventory_end>12</inventory_end>
+    </product>
+    <product ean="0194252198571" sku="APPLE-MBP-14-M1">
+      <name>Apple MacBook Pro 14&quot; M1 Pro</name>
+      <category>Laptops</category>
+      <brand>Apple</brand>
+      <quantity_sold>15</quantity_sold>
+      <unit_price>1999.00</unit_price>
+      <inventory_start>42</inventory_start>
+      <inventory_end>27</inventory_end>
+    </product>
+    <product ean="0740617325606" sku="KING-DDR5-32GB-FURY">
+      <name>Kingston FURY Beast 32GB (2x16GB) DDR5 6000MHz</name>
+      <category>Memory</category>
+      <brand>Kingston</brand>
+      <quantity_sold>17</quantity_sold>
+      <unit_price>124.99</unit_price>
+      <inventory_start>34</inventory_start>
+      <inventory_end>17</inventory_end>
+    </product>
+    <product ean="0196118999999" sku="DELL-XPS-15-9520">
+      <name>Dell XPS 15 (9520)</name>
+      <category>Laptops</category>
+      <brand>Dell</brand>
+      <quantity_sold>15</quantity_sold>
+      <unit_price>2349.00</unit_price>
+      <inventory_start>57</inventory_start>
+      <inventory_end>42</inventory_end>
+    </product>
+    <product ean="4719072618536" sku="MSI-RTX4090-GAMINGX">
+      <name>MSI GeForce RTX 4090 Gaming X Trio 24G</name>
+      <category>Graphics Cards</category>
+      <brand>MSI</brand>
+      <quantity_sold>11</quantity_sold>
+      <unit_price>1999.99</unit_price>
+      <inventory_start>27</inventory_start>
+      <inventory_end>16</inventory_end>
+    </product>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>25</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>73</inventory_start>
+      <inventory_end>48</inventory_end>
+    </product>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>42</inventory_start>
+      <inventory_end>41</inventory_end>
+    </product>
+    <product ean="0843591071393" sku="COR-DDR5-32GB-VENGEANCE">
+      <name>Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz</name>
+      <category>Memory</category>
+      <brand>Corsair</brand>
+      <quantity_sold>2</quantity_sold>
+      <unit_price>119.99</unit_price>
+      <inventory_start>13</inventory_start>
+      <inventory_end>11</inventory_end>
+    </product>
+    <product ean="4719331830172" sku="GIGA-B650-AORUS-ELITE">
+      <name>Gigabyte B650 AORUS Elite AX</name>
+      <category>Motherboards</category>
+      <brand>Gigabyte</brand>
+      <quantity_sold>1</quantity_sold>
+      <unit_price>219.99</unit_price>
+      <inventory_start>36</inventory_start>
+      <inventory_end>35</inventory_end>
+    </product>
+    <product ean="0843368065307" sku="AMD-RX7900XTX-24GB">
+      <name>Sapphire Nitro+ AMD Radeon RX 7900 XTX 24GB</name>
+      <category>Graphics Cards</category>
+      <brand>Sapphire</brand>
+      <quantity_sold>19</quantity_sold>
+      <unit_price>1199.99</unit_price>
+      <inventory_start>58</inventory_start>
+      <inventory_end>39</inventory_end>
+    </product>
+    <product ean="0617885022628" sku="STEEL-APEX-PRO">
+      <name>SteelSeries Apex Pro TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>SteelSeries</brand>
+      <quantity_sold>9</quantity_sold>
+      <unit_price>179.99</unit_price>
+      <inventory_start>52</inventory_start>
+      <inventory_end>43</inventory_end>
+    </product>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>7</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>40</inventory_start>
+      <inventory_end>33</inventory_end>
+    </product>
+    <product ean="5032037233679" sku="INTEL-I9-13900K">
+      <name>Intel Core i9-13900K</name>
+      <category>Processors</category>
+      <brand>Intel</brand>
+      <quantity_sold>11</quantity_sold>
+      <unit_price>589.00</unit_price>
+      <inventory_start>43</inventory_start>
+      <inventory_end>32</inventory_end>
+    </product>
+    <product ean="811659039989" sku="RAZER-BLACKSHARK-V2">
+      <name>Razer BlackShark V2</name>
+      <category>Headsets</category>
+      <brand>Razer</brand>
+      <quantity_sold>9</quantity_sold>
+      <unit_price>99.99</unit_price>
+      <inventory_start>30</inventory_start>
+      <inventory_end>21</inventory_end>
+    </product>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>5</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>10</inventory_start>
+      <inventory_end>5</inventory_end>
+    </product>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>12</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>24</inventory_start>
+      <inventory_end>12</inventory_end>
+    </product>
+  </products>
+</psi_report>

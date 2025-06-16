@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Dr Techno</store_name>
+  <store_address>Bulevar kralja Aleksandra 192, Beograd 11050</store_address>
+  <week_number>21</week_number>
+  <year>2024</year>
+  <report_date>2024-05-20</report_date>
+  <products>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>16</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>22</inventory_start>
+      <inventory_end>6</inventory_end>
+    </product>
+    <product ean="811659039989" sku="RAZER-BLACKSHARK-V2">
+      <name>Razer BlackShark V2</name>
+      <category>Headsets</category>
+      <brand>Razer</brand>
+      <quantity_sold>17</quantity_sold>
+      <unit_price>99.99</unit_price>
+      <inventory_start>41</inventory_start>
+      <inventory_end>24</inventory_end>
+    </product>
+    <product ean="0194252198571" sku="APPLE-MBP-14-M1">
+      <name>Apple MacBook Pro 14&quot; M1 Pro</name>
+      <category>Laptops</category>
+      <brand>Apple</brand>
+      <quantity_sold>12</quantity_sold>
+      <unit_price>1999.00</unit_price>
+      <inventory_start>55</inventory_start>
+      <inventory_end>43</inventory_end>
+    </product>
+    <product ean="4719331830172" sku="GIGA-B650-AORUS-ELITE">
+      <name>Gigabyte B650 AORUS Elite AX</name>
+      <category>Motherboards</category>
+      <brand>Gigabyte</brand>
+      <quantity_sold>8</quantity_sold>
+      <unit_price>219.99</unit_price>
+      <inventory_start>21</inventory_start>
+      <inventory_end>13</inventory_end>
+    </product>
+    <product ean="0617885022628" sku="STEEL-APEX-PRO">
+      <name>SteelSeries Apex Pro TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>SteelSeries</brand>
+      <quantity_sold>16</quantity_sold>
+      <unit_price>179.99</unit_price>
+      <inventory_start>63</inventory_start>
+      <inventory_end>47</inventory_end>
+    </product>
+  </products>
+</psi_report>

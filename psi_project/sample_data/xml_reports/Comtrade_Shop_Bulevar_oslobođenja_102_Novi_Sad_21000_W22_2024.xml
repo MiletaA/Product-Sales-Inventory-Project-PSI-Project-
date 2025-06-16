@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Comtrade Shop</store_name>
+  <store_address>Bulevar oslobođenja 102, Novi Sad 21000</store_address>
+  <week_number>22</week_number>
+  <year>2024</year>
+  <report_date>2024-05-27</report_date>
+  <products>
+    <product ean="0617885022628" sku="STEEL-APEX-PRO">
+      <name>SteelSeries Apex Pro TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>SteelSeries</brand>
+      <quantity_sold>7</quantity_sold>
+      <unit_price>179.99</unit_price>
+      <inventory_start>43</inventory_start>
+      <inventory_end>36</inventory_end>
+    </product>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>18</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>54</inventory_start>
+      <inventory_end>36</inventory_end>
+    </product>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>15</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>25</inventory_start>
+      <inventory_end>10</inventory_end>
+    </product>
+    <product ean="0740617325606" sku="KING-DDR5-32GB-FURY">
+      <name>Kingston FURY Beast 32GB (2x16GB) DDR5 6000MHz</name>
+      <category>Memory</category>
+      <brand>Kingston</brand>
+      <quantity_sold>20</quantity_sold>
+      <unit_price>124.99</unit_price>
+      <inventory_start>54</inventory_start>
+      <inventory_end>34</inventory_end>
+    </product>
+    <product ean="9876543210987" sku="LOGI-502">
+      <name>Logitech G502 Hero Mouse</name>
+      <category>Mice</category>
+      <brand>Logitech</brand>
+      <quantity_sold>7</quantity_sold>
+      <unit_price>80.00</unit_price>
+      <inventory_start>48</inventory_start>
+      <inventory_end>41</inventory_end>
+    </product>
+  </products>
+</psi_report>

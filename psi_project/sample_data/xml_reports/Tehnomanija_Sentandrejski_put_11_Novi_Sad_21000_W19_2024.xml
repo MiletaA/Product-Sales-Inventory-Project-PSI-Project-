@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Tehnomanija</store_name>
+  <store_address>Sentandrejski put 11, Novi Sad 21000</store_address>
+  <week_number>19</week_number>
+  <year>2024</year>
+  <report_date>2024-05-06</report_date>
+  <products>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>8</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>20</inventory_start>
+      <inventory_end>12</inventory_end>
+    </product>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>5</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>29</inventory_start>
+      <inventory_end>24</inventory_end>
+    </product>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>16</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>23</inventory_start>
+      <inventory_end>7</inventory_end>
+    </product>
+  </products>
+</psi_report>

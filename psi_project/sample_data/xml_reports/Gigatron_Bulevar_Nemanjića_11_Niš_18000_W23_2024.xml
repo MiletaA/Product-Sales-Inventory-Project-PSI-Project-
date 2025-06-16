@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Gigatron</store_name>
+  <store_address>Bulevar Nemanjića 11, Niš 18000</store_address>
+  <week_number>23</week_number>
+  <year>2024</year>
+  <report_date>2024-06-03</report_date>
+  <products>
+    <product ean="4719331830172" sku="GIGA-B650-AORUS-ELITE">
+      <name>Gigabyte B650 AORUS Elite AX</name>
+      <category>Motherboards</category>
+      <brand>Gigabyte</brand>
+      <quantity_sold>25</quantity_sold>
+      <unit_price>219.99</unit_price>
+      <inventory_start>34</inventory_start>
+      <inventory_end>9</inventory_end>
+    </product>
+    <product ean="0617885022628" sku="STEEL-APEX-PRO">
+      <name>SteelSeries Apex Pro TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>SteelSeries</brand>
+      <quantity_sold>10</quantity_sold>
+      <unit_price>179.99</unit_price>
+      <inventory_start>54</inventory_start>
+      <inventory_end>44</inventory_end>
+    </product>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>4</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>35</inventory_start>
+      <inventory_end>31</inventory_end>
+    </product>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>4</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>9</inventory_start>
+      <inventory_end>5</inventory_end>
+    </product>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>22</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>43</inventory_start>
+      <inventory_end>21</inventory_end>
+    </product>
+    <product ean="8806090781259" sku="SAMSUNG-ODYSSEY-G7">
+      <name>Samsung Odyssey G7 27&quot;</name>
+      <category>Monitors</category>
+      <brand>Samsung</brand>
+      <quantity_sold>13</quantity_sold>
+      <unit_price>599.99</unit_price>
+      <inventory_start>37</inventory_start>
+      <inventory_end>24</inventory_end>
+    </product>
+    <product ean="9876543210988" sku="LOGI-915">
+      <name>Logitech G915 TKL Keyboard</name>
+      <category>Keyboards</category>
+      <brand>Logitech</brand>
+      <quantity_sold>8</quantity_sold>
+      <unit_price>230.00</unit_price>
+      <inventory_start>22</inventory_start>
+      <inventory_end>14</inventory_end>
+    </product>
+    <product ean="0843591071393" sku="COR-DDR5-32GB-VENGEANCE">
+      <name>Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz</name>
+      <category>Memory</category>
+      <brand>Corsair</brand>
+      <quantity_sold>13</quantity_sold>
+      <unit_price>119.99</unit_price>
+      <inventory_start>55</inventory_start>
+      <inventory_end>42</inventory_end>
+    </product>
+  </products>
+</psi_report>

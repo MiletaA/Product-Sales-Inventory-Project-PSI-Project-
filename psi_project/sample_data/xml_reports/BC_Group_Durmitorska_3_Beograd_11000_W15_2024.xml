@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>BC Group</store_name>
+  <store_address>Durmitorska 3, Beograd 11000</store_address>
+  <week_number>15</week_number>
+  <year>2024</year>
+  <report_date>2024-04-08</report_date>
+  <products>
+    <product ean="0730143314392" sku="AMD-R9-7950X">
+      <name>AMD Ryzen 9 7950X</name>
+      <category>Processors</category>
+      <brand>AMD</brand>
+      <quantity_sold>17</quantity_sold>
+      <unit_price>549.00</unit_price>
+      <inventory_start>40</inventory_start>
+      <inventory_end>23</inventory_end>
+    </product>
+    <product ean="0740617325606" sku="KING-DDR5-32GB-FURY">
+      <name>Kingston FURY Beast 32GB (2x16GB) DDR5 6000MHz</name>
+      <category>Memory</category>
+      <brand>Kingston</brand>
+      <quantity_sold>12</quantity_sold>
+      <unit_price>124.99</unit_price>
+      <inventory_start>58</inventory_start>
+      <inventory_end>46</inventory_end>
+    </product>
+    <product ean="0196118999999" sku="DELL-XPS-15-9520">
+      <name>Dell XPS 15 (9520)</name>
+      <category>Laptops</category>
+      <brand>Dell</brand>
+      <quantity_sold>11</quantity_sold>
+      <unit_price>2349.00</unit_price>
+      <inventory_start>61</inventory_start>
+      <inventory_end>50</inventory_end>
+    </product>
+    <product ean="0889955031458" sku="LG-27GP850-B">
+      <name>LG 27GP850-B UltraGear 27&quot;</name>
+      <category>Monitors</category>
+      <brand>LG</brand>
+      <quantity_sold>25</quantity_sold>
+      <unit_price>449.99</unit_price>
+      <inventory_start>59</inventory_start>
+      <inventory_end>34</inventory_end>
+    </product>
+    <product ean="8806092026636" sku="SAMSUNG-980PRO-1TB">
+      <name>Samsung 980 Pro 1TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Samsung</brand>
+      <quantity_sold>13</quantity_sold>
+      <unit_price>109.99</unit_price>
+      <inventory_start>35</inventory_start>
+      <inventory_end>22</inventory_end>
+    </product>
+  </products>
+</psi_report>

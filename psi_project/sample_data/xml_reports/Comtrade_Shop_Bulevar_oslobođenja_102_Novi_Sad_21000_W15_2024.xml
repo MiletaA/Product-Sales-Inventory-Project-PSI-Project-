@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<psi_report>
+  <store_name>Comtrade Shop</store_name>
+  <store_address>Bulevar oslobođenja 102, Novi Sad 21000</store_address>
+  <week_number>15</week_number>
+  <year>2024</year>
+  <report_date>2024-04-08</report_date>
+  <products>
+    <product ean="0718037875543" sku="WD-BLACK-SN850X-2TB">
+      <name>WD Black SN850X 2TB NVMe SSD</name>
+      <category>Storage</category>
+      <brand>Western Digital</brand>
+      <quantity_sold>13</quantity_sold>
+      <unit_price>159.99</unit_price>
+      <inventory_start>58</inventory_start>
+      <inventory_end>45</inventory_end>
+    </product>
+    <product ean="0843368065307" sku="AMD-RX7900XTX-24GB">
+      <name>Sapphire Nitro+ AMD Radeon RX 7900 XTX 24GB</name>
+      <category>Graphics Cards</category>
+      <brand>Sapphire</brand>
+      <quantity_sold>21</quantity_sold>
+      <unit_price>1199.99</unit_price>
+      <inventory_start>28</inventory_start>
+      <inventory_end>7</inventory_end>
+    </product>
+    <product ean="811659039989" sku="RAZER-BLACKSHARK-V2">
+      <name>Razer BlackShark V2</name>
+      <category>Headsets</category>
+      <brand>Razer</brand>
+      <quantity_sold>14</quantity_sold>
+      <unit_price>99.99</unit_price>
+      <inventory_start>20</inventory_start>
+      <inventory_end>6</inventory_end>
+    </product>
+    <product ean="9876543210987" sku="LOGI-502">
+      <name>Logitech G502 Hero Mouse</name>
+      <category>Mice</category>
+      <brand>Logitech</brand>
+      <quantity_sold>3</quantity_sold>
+      <unit_price>80.00</unit_price>
+      <inventory_start>19</inventory_start>
+      <inventory_end>16</inventory_end>
+    </product>
+  </products>
+</psi_report>
