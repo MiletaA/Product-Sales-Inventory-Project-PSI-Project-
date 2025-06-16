@@ -24,6 +24,14 @@ ChartJS.register(
   Legend
 );
 
+interface Sale {
+  report__year: number;
+  report__week_number: number;
+  report__store__name: string;
+  quantity_sold: number;
+  total_revenue: string;
+}
+
 interface ProductDetailData {
   product: {
     ean: string;
@@ -31,7 +39,7 @@ interface ProductDetailData {
     brand: string | null;
     category: string | null;
   };
-  sales_history: any[];
+  sales_history: Sale[];
   total_sales: {
     total_quantity: number;
     total_revenue: number;
