@@ -131,14 +131,13 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # CORS Settings
-# In production, you should set this to your Vercel frontend's URL
+# For production, you must add your Vercel frontend's URL to this list.
+# You can do this by setting a `VERCEL_URL` environment variable in your Render dashboard.
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
 ]
-# You will need to add your Vercel deployment URL to this list.
-# You can also use an environment variable to manage this in production.
+
 VERCEL_URL = os.environ.get('VERCEL_URL')
 if VERCEL_URL:
-    CORS_ALLOWED_ORIGINS.append(f"https://{VERCEL_URL}")
-
+    CORS_ALLOWED_ORIGINS.append(VERCEL_URL)
