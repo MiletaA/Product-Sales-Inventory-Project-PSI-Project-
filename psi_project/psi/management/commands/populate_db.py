@@ -9,12 +9,30 @@ from django.core.files.uploadedfile import SimpleUploadedFile
 class Command(BaseCommand):
     help = 'Clears existing data and populates the database from sample XML files.'
 
+    def add_arguments(self, parser):
+        parser.add_argument(
+            '--noinput', '--no-input',
+            action='store_false',
+            dest='interactive',
+            help='Do not prompt for confirmation (used by build.sh on deploy).'
+        )
+        parser.add_argument(
+            '--if-empty',
+            action='store_true',
+            help='Only populate when there are no weekly reports yet, so real data is never wiped.'
+        )
+
     def handle(self, *args, **options):
-        self.stdout.write(self.style.WARNING('This command will delete all existing data for Companies, Stores, Products, WeeklyReports, and SalesData.'))
-        confirmation = input('Are you sure you want to continue? (y/n): ')
-        if confirmation.lower() != 'y':
-            self.stdout.write(self.style.ERROR('Operation cancelled.'))
+        if options['if_empty'] and WeeklyReport.objects.exists():
+            self.stdout.write('Database already has reports. Skipping sample data.')
             return
+
+        self.stdout.write(self.style.WARNING('This command will delete all existing data for Companies, Stores, Products, WeeklyReports, and SalesData.'))
+        if options['interactive']:
+            confirmation = input('Are you sure you want to continue? (y/n): ')
+            if confirmation.lower() != 'y':
+                self.stdout.write(self.style.ERROR('Operation cancelled.'))
+                return
 
         # Clear existing data
         self.stdout.write('Clearing existing data...')
